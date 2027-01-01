@@ -1,0 +1,14 @@
+datasets/
+
+# Large embeddings, arrays, and datasets
+*.dat
+*.npy
+*.fvecs
+*.ivecs
+*.tar.gz
+*.parquet
+Level 5 - Dense Retrieval/biencoder_experiment/embeddings/
+Level 6 - Approximate Nearest Neighbour Search/sift/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
